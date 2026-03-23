@@ -1,19 +1,21 @@
 # ADCAM Wiki
 
-ADCAM makes uses of three GitHub repos:
-
-* The current [ADCAM](https://github.com/analogdevicesinc/ADCAM) repo: contains the evaluation kit source code.
-* [ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/tree/main): contains Linux V4L2 Camera Sensor drivers for the NXP iMX-8MP, NVIDIA Jetson Orin Nano and the Raspberry Pi 5.
-* [libaditof](https://github.com/analogdevicesinc/libaditof): contains the SDK source code.
-
 ## Configuration
 
 ```  
+ADCAM Evaluation Kit
+
 (A)        (B)                               (C1)                                         (D)
 Imager --> Single or Dual Pulstarix ---(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
                                     \        (C2)                                     /
                                      \-(2)-> Linux V4L2 Capture Driver (SoC)       --/
 ```
+
+ADCAM makes uses of three GitHub repos:
+
+* The current [ADCAM](https://github.com/analogdevicesinc/ADCAM) repo: contains the evaluation kit source code.
+* [ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/tree/main) (C2): contains Linux V4L2 Camera Sensor drivers for the NXP iMX-8MP, NVIDIA Jetson Orin Nano and the Raspberry Pi 5.
+* [libaditof](https://github.com/analogdevicesinc/libaditof) (D): contains the SDK source code.
 
 * (1) - I2C (or SPI - not supported by ADCAM, but an SPI ADSD3500 Camera Sensor Driver is available)
 * (2) - MIPI; for the configuration see the **ADSD3500 Camera Integration Guide**.
