@@ -28,3 +28,14 @@ Dual ADSD3500 does all depth compute process.
 * VGA, QVGA and QMP - frame data is interleaved. In (D), the depth compute library de-interleaves frame data.
 * MP - frame data is not interleaved.
 
+### Single ADSD3500 Configuration
+
+Single ADSD3500 does:
+
+* Partial depth compute for ADTF3175D Megapixel.
+* Full depth compute for everything else.
+
+#### Frame Data at (C2)
+
+* VGA, QVGA and QMP - frame data is interleaved. In (D), the depth compute library de-interleaves frame data.
+* MP - frame data is interleaved and requires additional processing for depth, absolute brightness (AB) and confidence frame extraction.
