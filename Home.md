@@ -20,6 +20,7 @@ ADCAM makes uses of three GitHub repos:
 * (1) - I2C (or SPI - not supported by ADCAM, but an SPI ADSD3500 Camera Sensor Driver is available)
 * (2) - MIPI; for the configuration see the **ADSD3500 Camera Integration Guide**.
 * (3) - V4L2 between kernel space and the SDK in user space
+* (4) - can be direct to **libaditof** C++ API calls or via the, included, **libaditof** Python bindings
 
 Where (C1) is provided by the SoC Linux V4L2 driver stack.
 
