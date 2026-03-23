@@ -21,6 +21,8 @@ ADCAM makes uses of three GitHub repos:
 * (2) - MIPI; for the configuration see the **ADSD3500 Camera Integration Guide**.
 * (3) - V4L2 between kernel space and the SDK in user space
 
+Where (C1) is provided by the SoC Linux V4L2 driver stack.
+
 ### Dual ADSD3500 Configuration
 
 Dual ADSD3500 does all depth compute process.
