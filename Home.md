@@ -4,13 +4,13 @@
 
 ```  
 (A)        (B)                   (C1)                                         (D)
-Imager --> Dual Pulstarix -(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
-                                 (C2)                                     /
-                          -(2)-> Linux V4L2 Capture Driver (SoC)       --/
+Imager --> Dual Pulstarix ---(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
+                          \        (C2)                                     /
+                           \-(2)-> Linux V4L2 Capture Driver (SoC)       --/
 ```
 
-* (1) - I2C (or SPI)
-* (2) - MIPI
+* (1) - I2C (or SPI - not supported by ADCAM, but an SPI ADSD3500 Camera Sensor Driver is available)
+* (2) - MIPI; for the configuration see the **ADSD3500 Camera Integration Guide**.
 * (3) - V4L2 between kernel space and the SDK in user space
 
 ### Dual ADSD3500 Configuration
