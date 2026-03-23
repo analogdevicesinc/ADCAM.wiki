@@ -9,10 +9,10 @@ ADCAM makes uses of three GitHub repos:
 ## Configuration
 
 ```  
-(A)        (B)                   (C1)                                         (D)
-Imager --> Dual Pulstarix ---(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
-                          \        (C2)                                     /
-                           \-(2)-> Linux V4L2 Capture Driver (SoC)       --/
+(A)        (B)                               (C1)                                         (D)
+Imager --> Single or Dual Pulstarix ---(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
+                                    \        (C2)                                     /
+                                     \-(2)-> Linux V4L2 Capture Driver (SoC)       --/
 ```
 
 * (1) - I2C (or SPI - not supported by ADCAM, but an SPI ADSD3500 Camera Sensor Driver is available)
