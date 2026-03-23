@@ -1,0 +1,23 @@
+# ADCAM Wiki
+
+## Configuration
+
+```  
+(A)        (B)                   (C1)                                         (D)
+Imager --> Dual Pulstarix -(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
+                                 (C2)                                     /
+                          -(2)-> Linux V4L2 Capture Driver (SoC)       --/
+```
+
+* (1) - I2C (or SPI)
+* (2) - MIPI
+* (3) - V4L2 between kernel space and the SDK in user space
+
+### Dual ADSD3500 Configuration
+
+Dual ADSD3500 does all depth compute process.
+
+#### Frame Data at (C2)
+
+* VGA, QVGA and QMP - frame data is interleaved. In (D), the depth compute library de-interleaves frame data.
+* MP - frame data is not interleaved.
