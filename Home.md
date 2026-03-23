@@ -1,5 +1,11 @@
 # ADCAM Wiki
 
+ADCAM makes uses of three GitHub repos:
+
+* The current [ADCAM](https://github.com/analogdevicesinc/ADCAM) repo: contains the evaluation kit source code.
+* [ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/tree/main): contains Linux V4L2 Camera Sensor drivers for the NXP iMX-8MP, NVIDIA Jetson Orin Nano and the Raspberry Pi 5.
+* [libaditof](https://github.com/analogdevicesinc/libaditof): contains the SDK source code.
+
 ## Configuration
 
 ```  
@@ -21,3 +27,4 @@ Dual ADSD3500 does all depth compute process.
 
 * VGA, QVGA and QMP - frame data is interleaved. In (D), the depth compute library de-interleaves frame data.
 * MP - frame data is not interleaved.
+
