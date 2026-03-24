@@ -7,7 +7,8 @@
 * [ADSD3500 Linux V4L2 Camera Sensor driver used by the ADCAM eval kit: ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/wiki)
 * [SDK used by ADCAM eval kit: libaditof](https://github.com/analogdevicesinc/libaditof/wiki)
 * [ADSD3500 API Wiki](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175x-adsd3500)
-* doyxgen documentation when ADCAM eval kit is built. 
+* doyxgen documentation when ADCAM eval kit is built.
+* Apps notes package - available from ADI.
 
 ## Configuration
 
