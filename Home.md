@@ -1,6 +1,6 @@
 # ADCAM Wiki
 
-Note, the ADCAM documentation is in the repo as a markdown file. Refer to the ADCAM-CameraKit markdown in the **doc/user-guide** folder for your release in the **ADCAM **repo.
+Note, the ADCAM documentation is in the repo as a markdown file. Refer to the ADCAM-CameraKit markdown in the **doc/user-guide** folder for your release in the **ADCAM** repo.
 
 ## Configuration
 
