@@ -1,14 +1,25 @@
 # ADCAM Wiki
 
+## Repos
+
+* https://github.com/analogdevicesinc/ADCAM
+* https://github.com/analogdevicesinc/ToF-drivers
+* https://github.com/analogdevicesinc/libaditof
+
 ## Documentation References
 
-* [ADCAM eval kit documentation Wiki](https://github.com/analogdevicesinc/ADCAM/wiki)
-* the ADCAM eval kit documentation is in the repo as a markdown file. Refer to the ADCAM-CameraKit markdown in the **doc/user-guide** folder for your release in the **ADCAM** repo. For example, [see here](https://github.com/analogdevicesinc/ADCAM/blob/main/doc/user-guide/ADCAM-CameraKit-020.md)
-* [ADSD3500 Linux V4L2 Camera Sensor driver used by the ADCAM eval kit: ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/wiki)
-* [SDK used by ADCAM eval kit: libaditof](https://github.com/analogdevicesinc/libaditof/wiki)
-* [ADSD3500 API Wiki](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175x-adsd3500)
-* doyxgen documentation when ADCAM eval kit is built.
-* Apps notes package - available from ADI.
+* Repo documentation covering: ADCM, ToF-drivers and libaditof
+  * [ADCAM eval kit documentation Wiki](https://github.com/analogdevicesinc/ADCAM/wiki)
+  * [ADSD3500 Linux V4L2 Camera Sensor driver used by the ADCAM eval kit: ToF-drivers](https://github.com/analogdevicesinc/ToF-drivers/wiki)
+  * [SDK used by ADCAM eval kit: libaditof](https://github.com/analogdevicesinc/libaditof/wiki)
+  * Doyxgen documentation when ADCAM eval kit is built.
+
+* Eval kit usage documentation 
+  * The ADCAM eval kit documentation is in the repo as a markdown file. Refer to the ADCAM-CameraKit markdown in the **doc/user-guide** folder for your release in the **ADCAM** repo. For example, [see here](https://github.com/analogdevicesinc/ADCAM/blob/main/doc/user-guide/ADCAM-CameraKit-020.md)
+
+* Other
+  * [ADSD3500 API Wiki](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175x-adsd3500)
+  * Apps notes package (contact your ADI FAE).
 
 ## Configuration
 
