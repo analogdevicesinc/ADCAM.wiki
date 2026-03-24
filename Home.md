@@ -5,10 +5,10 @@
 ```  
 ADCAM Evaluation Kit
 
-(A)        (B)                               (C1)                                         (D)
+(A)        (B)                             (C1)                                         (D)
 Imager --> Single or Dual ADSD3500---(1)-> Linux V4L2 Camera Sensor Driver (ADI) -(3)-> SDK w/ Depth Compute Library -(4)-> Tools
-                                    |        (C2)                                    |
-                                    |--(2)-> Linux V4L2 Capture Driver (SoC)       --|
+                                   |       (C2)                                    |
+                                   |-(2)-> Linux V4L2 Capture Driver (SoC)       --|
 ```
 
 ADCAM makes uses of three GitHub repos:
